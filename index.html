@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Chaurasia | React.js & JS | MySQL</title>
+
+    <!-- Load Lucide Icons -->
+    <script type="module" src="https://unpkg.com/lucide@latest"></script>
+    <!-- External stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#home" class="logo">Deepak Chaurasia</a>
+
+                <!-- Desktop Navigation -->
+                <nav class="nav-links">
+                    <a href="#summary">Summary</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#education">Education</a>
+                </nav>
+
+                <!-- Mobile Menu Button (Hamburger) --><button id="mobile-menu-button" class="mobile-menu-button"
+                    aria-label="Toggle Navigation">
+                    <i data-lucide="menu" class="w-6 h-6 text-secondary"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu">
+            <nav class="container">
+                <a href="#summary">Summary</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container py-8">
+
+        <!-- Hero/Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-icon-wrapper">
+                <div class="hero-icon">
+                    <img src="./asserts/my_jpeg.jpeg" alt="Deepak Chaurasia" class="profile-photo" />
+                </div>
+            </div>
+            <h1 class="hero-title">Deepak Chaurasia</h1>
+            <p class="hero-subtitle">Motivated Java Developer & React.js / JS Dev | Spring Boot & JPA Enthusiast</p>
+
+            <!-- Contact Info and Social Links -->
+            <div class="social-links">
+                <a href="mailto:chaurasiadeepak300@gmail.com" title="Email Deepak" target="_blank">
+                    <i data-lucide="mail"></i>
+                    Email
+                </a>
+                <a href="https://leetcode.com/u/deepak_chaurasiya" target="_blank" title="LeetCode Profile">
+                    <i data-lucide="external-link"></i>
+                    LeetCode
+                </a>
+                <a href="https://www.hackerrank.com/profile/chaurasia_deepak" target="_blank"
+                    title="HackerRank Profile">
+                    <i data-lucide="code-square"></i>
+                    HackerRank
+                </a>
+                <a href="https://github.com/DeepakChaurasia30" target="_blank" title="GitHub Profile">
+                    <i data-lucide="github"></i>
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/engg-deepak-chaurasia" target="_blank"
+                    title="LinkedIn Profile">
+                    <i data-lucide="linkedin"></i>
+                    LinkedIn
+                </a>
+            </div>
+        </section>
+
+        <!-- Summary Section -->
+        <section id="summary" class="section">
+            <h2 class="section-title">SUMMARY</h2>
+            <p class="summary-text">
+                Motivated Java Developer with expertise in Core Java, Spring Boot, and JPA. Skilled in designing and
+                developing scalable applications, RESTful APIs, and database integration. Strong problem-solving ability
+                with a focus on writing clean, efficient code and eager to contribute in a professional environment.
+            </p>
+        </section>
+
+        <!-- Main Content Grid -->
+        <div class="main-grid">
+
+            <!-- Left Column: Skills & Education -->
+            <div class="left-column">
+
+                <!-- Technical Skills Section -->
+                <section id="skills" class="section">
+                    <h2 class="section-title">TECHNICAL SKILLS</h2>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <p>Programming Languages</p>
+                            <div class="badge-group">
+                                <span class="badge">Java</span>
+                                <span class="badge">SQL</span>
+                                <span class="badge">HTML</span>
+                                <span class="badge">JavaScript</span> <!-- Added JS -->
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <p>Frameworks & Libraries</p>
+                            <div class="badge-group">
+                                <span class="badge">Spring Boot</span>
+                                <span class="badge">Spring Security</span>
+                                <span class="badge">JPA/Hibernate</span>
+                                <span class="badge">React.js</span> <!-- Updated to full React.js -->
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <p>Build & Deployment Tools</p>
+                            <div class="badge-group">
+                                <span class="badge">Maven</span>
+                                <span class="badge">Apache Tomcat</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <p>Databases</p>
+                            <div class="badge-group">
+                                <span class="badge">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <p>Version Control & Collaboration</p>
+                            <div class="badge-group">
+                                <span class="badge">Git</span>
+                                <span class="badge">GitHub</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <p>API Development & Testing</p>
+                            <div class="badge-group">
+                                <span class="badge">RESTful APIs</span>
+                                <span class="badge">Postman</span>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <p>Other Tools & IDEs</p>
+                            <div class="badge-group">
+                                <span class="badge">Eclipse</span>
+                                <span class="badge">IntelliJ IDEA</span>
+                                <span class="badge">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Education Section -->
+                <section id="education" class="section">
+                    <h2 class="section-title">EDUCATION</h2>
+                    <div class="space-y-6">
+                        <!-- B.Tech -->
+                        <div class="timeline-item education-item">
+                            <h3 class="timeline-header-title">Bachelor of Technology in CSE</h3>
+                            <p>RD Engineering College affiliated to AKTU University</p>
+                            <p>Aug 2022 – Aug 2026 | CGPA: 7.2/10</p>
+                        </div>
+                        <!-- Intermediate (12th) -->
+                        <div class="timeline-item education-item">
+                            <h3 class="timeline-header-title">Intermediate (12th), PCMB</h3>
+                            <p>Government Sarvodaya Bal Vidyalaya (Gandhi Memorial)</p>
+                            <p>2022 | Percentage: 70.83%</p>
+                        </div>
+                        <!-- Matriculation (10th) -->
+                        <div class="timeline-item education-item">
+                            <h3 class="timeline-header-title">Matriculation (10th)</h3>
+                            <p>New Adarsh Public School</p>
+                            <p>2020 | Percentage: 84.6%</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Experience & Projects -->
+            <div class="right-column">
+
+                <!-- Experience Section -->
+                <section id="experience" class="section">
+                    <h2 class="section-title">EXPERIENCE</h2>
+                    <div class="space-y-8">
+                        <!-- SDE Intern – GrowthWithGuidance -->
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h3 class="timeline-header-title">SDE Intern - GrowthWithGuidance</h3>
+                                <span class="timeline-date">July 2025 – August 2025</span>
+                            </div>
+                            <ul class="timeline-list">
+                                <li>Worked on Java-based projects integrating Spring Boot and JPA for data-driven
+                                    applications.</li>
+                                <li>Assisted in implementing features, performing unit testing, and improving database
+                                    performance.</li>
+                                <li>Developed problem-solving skills while collaborating on scalable software solutions.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Java Developer Intern – To-Let Globe -->
+                        <div class="timeline-item">
+                            <div class="timeline-header">
+                                <h3 class="timeline-header-title">Java Developer Intern - To-Let Globe</h3>
+                                <span class="timeline-date">April 2025 – June 2025</span>
+                            </div>
+                            <ul class="timeline-list">
+                                <li>Assisted in developing and maintaining Java applications using Core Java, Spring
+                                    Boot, and JPA.</li>
+                                <li>Supported database operations with SQL and contributed to building RESTful APIs.
+                                </li>
+                                <li>Gained hands-on experience in backend development, debugging, and code optimization.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Projects Section -->
+                <section id="projects" class="section">
+                    <h2 class="section-title">PROJECTS</h2>
+                    <div class="space-y-6">
+
+                        <!-- Project 1: ReactJS  Bhagavad Gita Web App -->
+                        <div class="timeline-item project-item">
+                            <h3 class="timeline-header-title"> Bhagavad Gita Web App</h3>
+                            <p class="tech-stack">React.js | HTML | CSS</p>
+                            <ul class="timeline-list">
+                                <li>A simple and elegant Bhagavad Gita web application built using Vite + React, showcasing verses, chapters, and teachings of the Gita in a modern responsive UI.</li>
+                            </ul>
+                            <a href="https://deepakchaurasia30.github.io/BhagavadGitaWeb/" target="_blank"
+                                class="project-link-button" title="View Project on GitHub ">
+                                <i data-lucide="Live Link"></i>
+                                View Project
+                            </a>
+                        </div>
+
+                        <!-- Project 2: AI Model Integration (Ollama – Mistral) -->
+                        <div class="timeline-item project-item">
+                            <h3 class="timeline-header-title">AI Model Integration (Ollama – Mistral)</h3>
+                            <p class="tech-stack">Spring Boot Ai</p>
+                            <ul class="timeline-list">
+                                <li>Integrated an AI model into Spring Boot, invoking the Mistral API for intelligent
+                                    responses.</li>
+                            </ul>
+                            <!-- <a href="https://github.com/deepakchaurasia/ai-model-integration" target="_blank"
+                                class="project-link-button" title="View Project on GitHub (Dummy Link)">
+                                <i data-lucide="github"></i>
+                                View Project
+                            </a> -->
+                        </div>
+
+                        <!-- Project 2: AI Model Integration (Ollama – Mistral) -->
+                        <div class="timeline-item project-item">
+                            <h3 class="timeline-header-title">Web Based Calculator Servlets|JSP</h3>
+                            <p class="tech-stack">Servlets | JSP | RESTAPAPI |Apache</p>
+                            <ul class="timeline-list">
+                                <li>Integrated Servlets with JSP(JAVA Server Page)and use Apache as Server.</li>
+                            </ul>
+                            <a href="https://github.com/DeepakChaurasia30/java_servlet" target="_blank"
+                                class="project-link-button" title="View Project on GitHub">
+                                <i data-lucide="Github"></i>
+                                View Project
+                            </a>
+                        </div>
+
+                        <!-- Project 3: Portfolio Website -->
+                        <div class="timeline-item project-item">
+                            <h3 class="timeline-header-title">Portfolio Website</h3>
+                            <p class="tech-stack">HTML, CSS (Aug 2024)</p>
+                            <ul class="timeline-list">
+                                <li>Developed a personal website to showcase technical skills and projects.</li>
+                            </ul>
+                            <a href="https://deepakchaurasia30.github.io/my-portfolio/" target="_blank" class="project-link-button" title="This Website!">
+                                <i data-lucide="monitor"></i>
+                                Live Link
+                            </a>
+                        </div>
+
+                        <!-- Project 4: Billing Software -->
+                        <div class="timeline-item project-item">
+                            <h3 class="timeline-header-title">Billing Software (School Project)(Private Repository)</h3>
+                            <p class="tech-stack">VB6, SQL, MS Access</p>
+                            <ul class="timeline-list">
+                                <li>Designed a basic billing system during school days for practical learning.</li>
+                            </ul>
+                            <a href="https://youtu.be/N3PmrUw5Bxw?si=S4pqljfqopHWD0cp" target="_blank" class="project-link-button" title="This Website!">
+                                <i data-lucide="monitor"></i>
+                                YT video</a>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year"></span> Deepak Chaurasia. All rights reserved.</p>
+            <p>Built with pure HTML and standard CSS.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        // --- JavaScript for dynamic elements and interactivity ---
+
+        // 1. Initialize Lucide Icons (to render icons)
+        // This function searches for all elements with a data-lucide attribute and replaces them with corresponding SVG icons.
+        lucide.createIcons();
+
+        // 2. Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function () {
+            const menu = document.getElementById('mobile-menu');
+            const isHidden = menu.style.display === 'none' || menu.style.display === '';
+            menu.style.display = isHidden ? 'block' : 'none';
+
+            const iconElement = this.querySelector('[data-lucide]');
+            const newIcon = isHidden ? 'x' : 'menu';
+
+            iconElement.setAttribute('data-lucide', newIcon);
+            lucide.replace(iconElement); // Re-render icon after change
+        });
+
+        // 3. Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                const menu = document.getElementById('mobile-menu');
+                menu.style.display = 'none';
+
+                const button = document.getElementById('mobile-menu-button');
+                const iconElement = button.querySelector('[data-lucide]');
+                iconElement.setAttribute('data-lucide', 'menu');
+                lucide.replace(iconElement);
+            });
+        });
+
+        // 4. Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
